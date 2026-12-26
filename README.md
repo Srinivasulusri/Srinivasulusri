@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/Srinivasulusri"><img src="assets/header.svg" width="100%" alt="Kummara Lakshmi Srinivasulu — Data Science, AI/ML and Generative AI"/></a></p>
+<p align="center"><a href="https://github.com/Srinivasulusri"><img src="assets/header.svg" width="100%" alt="Lakshmi Srinivasulu Kummara — Data Science, AI/ML and Generative AI"/></a></p>
 <p align="center"><img src="assets/focus.svg" width="100%" alt="Data Science, Machine Learning and Generative AI"/></p>
 
 <p align="center"><img src="assets/status.svg" alt="Open to work"/> <img src="assets/degree.svg" alt="B.E. CSE"/> <img src="assets/domain.svg" alt="Data Science, AI and ML"/></p>
